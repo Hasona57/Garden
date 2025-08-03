@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Garden Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>My Garden Simulator</h1>
+        <nav class="navigation">
+            <a href="index.html" class="nav-active">Plant Stuff</a>
+            <a href="garden.html">Take Care of Plants</a>
+        </nav>
+    </header>
+    
+    <main class="container">
+        <section class="control-panel">
+            <h2>Plant Selection</h2>
+            <div class="plant-controls">
+                <label for="flower-type">Choose your flower:</label>
+                <select id="flower-type" class="flower-selector">
+                    <option value="rose">🌹 Rose</option>
+                    <option value="sunflower">🌻 Sunflower</option>
+                    <option value="tulip">🌷 Tulip</option>
+                    <option value="daisy">🌼 Daisy</option>
+                </select>
+                <button id="clear-garden" class="clear-btn">Clear Garden</button>
+            </div>
+        </section>
+        
+        <section class="garden-info">
+            <div class="info-card">
+                <h3>My Garden Stats</h3>
+                <p>Flowers I planted: <span id="flower-count" class="stat-number">0</span></p>
+                <p>Season right now: <span id="current-season" class="season-display">Spring</span></p>
+            </div>
+        </section>
+        
+        <section class="garden-container">
+            <h2>Click the squares to plant flowers!</h2>
+            <div class="garden-grid" id="garden-grid"></div>
+        </section>
+        
+        <section class="action-buttons">
+            <button id="grow-flowers" class="action-btn primary">Grow Flowers</button>
+            <button id="change-season" class="action-btn secondary">Change Season</button>
+        </section>
+        
+        <section class="stats-panel">
+            <h3>Session Stats</h3>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-label">Time spent:</span>
+                    <span id="time-counter" class="stat-value">0</span> seconds
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Total clicks:</span>
+                    <span id="click-counter" class="stat-value">0</span>
+                </div>
+            </div>
+            <button id="fun-facts-btn" class="fun-btn">Random Garden Fact!</button>
+            <div id="fun-fact-display" class="fun-fact-box"></div>
+        </section>
+    </main>
+    
+    <footer class="site-footer">
+        <p>Made this for my coding class. Took forever but I think it's pretty cool! Try planting different flowers :)</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

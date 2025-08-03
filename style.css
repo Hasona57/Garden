@@ -1,0 +1,539 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+.main-header {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.main-header h1 {
+    font-size: 2.2rem;
+    color: #667eea;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #667eea;
+    font-weight: 600;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    border: 2px solid #667eea;
+}
+
+.navigation a:hover {
+    background: #667eea;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.navigation a.nav-active {
+    background: #667eea;
+    color: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    display: grid;
+    gap: 2rem;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+section h2 {
+    color: #667eea;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 5px;
+}
+
+.control-panel {
+    background: lightcyan;
+}
+
+.plant-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.flower-selector {
+    padding: 0.5rem;
+    border: 2px solid #667eea;
+    border-radius: 8px;
+    background: white;
+    font-size: 1rem;
+}
+
+.clear-btn {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.clear-btn:hover {
+    background: #ff5252;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+.info-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: lightyellow;
+    padding: 15px;
+    border-radius: 8px;
+    border: 2px solid orange;
+}
+
+.stat-number, .season-display {
+    font-weight: bold;
+    color: #764ba2;
+    font-size: 1.2rem;
+}
+
+.garden-container {
+    background: lightgreen;
+}
+
+.garden-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+    gap: 8px;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    min-height: 400px;
+}
+
+.garden-spot {
+    background: #90EE90;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+    border: 2px solid #4CAF50;
+    aspect-ratio: 1;
+}
+
+.garden-spot:hover {
+    background: #7FDD7F;
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+}
+
+.garden-spot.planted {
+    background: #8B4513;
+    color: white;
+    font-weight: bold;
+    cursor: default;
+}
+
+.garden-spot.planted:hover {
+    transform: scale(1.05);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.action-btn {
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.action-btn.primary {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+}
+
+.action-btn.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.action-btn.secondary {
+    background: linear-gradient(45deg, #ffecd2, #fcb69f);
+    color: #333;
+}
+
+.action-btn.secondary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(252, 182, 159, 0.4);
+}
+
+.stats-panel {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.stat-item {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat-value {
+    font-weight: bold;
+    color: #764ba2;
+    font-size: 1.2rem;
+}
+
+.fun-btn {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.fun-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.fun-fact-box {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    min-height: 50px;
+    border-left: 4px solid #667eea;
+}
+
+.health-monitor {
+    background: lightcyan;
+}
+
+.health-bar-container {
+    margin-top: 15px;
+}
+
+.health-bar {
+    width: 250px;
+    height: 20px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #667eea;
+}
+
+.health-fill {
+    height: 100%;
+    background: green;
+    width: 75%;
+    transition: width 0.5s ease;
+}
+
+.health-status {
+    font-weight: bold;
+    color: #0abde3;
+    font-size: 1.2rem;
+}
+
+.weather-control {
+    background: lightyellow;
+}
+
+.weather-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.weather-btn {
+    padding: 0.8rem 1.2rem;
+    border: none;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.weather-btn.sunny {
+    background: linear-gradient(45deg, #feca57, #ff9ff3);
+}
+
+.weather-btn.rainy {
+    background: linear-gradient(45deg, #54a0ff, #2e86de);
+    color: white;
+}
+
+.weather-btn.cloudy {
+    background: linear-gradient(45deg, #a4b0be, #747d8c);
+    color: white;
+}
+
+.weather-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.weather-status {
+    font-size: 1.1rem;
+}
+
+.water-system {
+    background: lightblue;
+}
+
+.water-controls {
+    display: block;
+}
+
+.water-btn {
+    background: #48dbfb;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.water-btn:hover {
+    background: #0abde3;
+}
+
+.water-stats {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.water-count, .water-level {
+    font-weight: bold;
+    color: #0abde3;
+    font-size: 1.2rem;
+}
+
+.water-tank {
+    width: 200px;
+    height: 100px;
+    background: #f1f2f6;
+    border: 3px solid #0abde3;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.water-fill {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(0deg, #0abde3, #48dbfb);
+    height: 100%;
+    transition: height 0.5s ease;
+    border-radius: 12px;
+}
+
+.plant-checker {
+    background: linear-gradient(135deg, #c3ec52 0%, #0ba360 100%);
+}
+
+.health-form {
+    margin-bottom: 1rem;
+}
+
+.form-group {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.plant-input {
+    padding: 0.8rem;
+    border: 2px solid #0ba360;
+    border-radius: 10px;
+    font-size: 1rem;
+    flex: 1;
+    min-width: 200px;
+}
+
+.check-btn {
+    background: linear-gradient(45deg, #0ba360, #3c6382);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.check-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(11, 163, 96, 0.4);
+}
+
+.analysis-result {
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    min-height: 60px;
+    border-left: 4px solid #0ba360;
+    font-weight: 500;
+}
+
+.status-display {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+}
+
+.status-box {
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.1rem;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #ff9a9e;
+}
+
+.gardener-quiz {
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+}
+
+.quiz-container {
+    text-align: center;
+}
+
+.name-input {
+    padding: 0.8rem;
+    border: 2px solid #fcb69f;
+    border-radius: 10px;
+    font-size: 1rem;
+    margin: 1rem;
+    min-width: 200px;
+}
+
+.quiz-btn {
+    background: linear-gradient(45deg, #fcb69f, #ffecd2);
+    color: #333;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.quiz-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(252, 182, 159, 0.4);
+}
+
+.quiz-result {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    font-weight: 600;
+    min-height: 50px;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: #667eea;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+    
+    .main-header h1 {
+        font-size: 2rem;
+    }
+    
+    .navigation {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .garden-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+    }
+    
+    .form-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .weather-buttons {
+        flex-direction: column;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

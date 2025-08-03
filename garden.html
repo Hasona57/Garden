@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garden Care Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>Garden Care Page</h1>
+        <nav class="navigation">
+            <a href="index.html">Plant Stuff</a>
+            <a href="garden.html" class="nav-active">Take Care of Plants</a>
+        </nav>
+    </header>
+    
+    <main class="container">
+        <section class="health-monitor">
+            <h2>How Healthy Are My Plants?</h2>
+            <div class="health-display">
+                <div class="health-info">
+                    <p>Garden Health: <span id="garden-health" class="health-status">Good</span></p>
+                    <div class="health-bar-container">
+                        <div class="health-bar">
+                            <div id="health-fill" class="health-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="weather-control">
+            <h2>Weather Controls</h2>
+            <div class="weather-buttons">
+                <button id="sunny-weather" class="weather-btn sunny">☀️ Make it Sunny</button>
+                <button id="rainy-weather" class="weather-btn rainy">🌧️ Make it Rain</button>
+                <button id="cloudy-weather" class="weather-btn cloudy">☁️ Make it Cloudy</button>
+            </div>
+            <p class="weather-status">Weather right now: <span id="current-weather">Sunny</span></p>
+        </section>
+        
+        <section class="water-system">
+            <h2>Water My Plants</h2>
+            <div class="water-controls">
+                <button id="water-plants" class="water-btn">💧 Water Everything!</button>
+                <div class="water-stats">
+                    <p>Times I watered today: <span id="water-count" class="water-count">0</span></p>
+                    <p>Water tank: <span id="water-percentage" class="water-level">100</span>% full</p>
+                </div>
+                <div class="water-tank">
+                    <div id="water-fill" class="water-fill"></div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="plant-checker">
+            <h2>Check My Plants</h2>
+            <form id="health-form" class="health-form">
+                <div class="form-group">
+                    <label for="plant-name">What plant do you want to check?</label>
+                    <input type="text" id="plant-name" placeholder="rose, tulip, sunflower, daisy" class="plant-input">
+                    <button type="submit" class="check-btn">Check It!</button>
+                </div>
+            </form>
+            <div id="health-result" class="analysis-result"></div>
+        </section>
+        
+        <section class="status-display">
+            <h2>Garden Status</h2>
+            <div id="care-garden" class="status-box">
+                <p>Garden activity updates will appear here...</p>
+            </div>
+        </section>
+        
+        <section class="gardener-quiz">
+            <h2>Gardener Personality Test</h2>
+            <div class="quiz-container">
+                <p>Discover your gardening style!</p>
+                <input type="text" id="name-input" placeholder="Enter your name" class="name-input">
+                <button onclick="tellMeAboutGardening()" class="quiz-btn">Find My Style</button>
+                <div id="gardener-result" class="quiz-result"></div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="site-footer">
+        <p>This is the care page where you can water plants and change weather. Pretty cool right?</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

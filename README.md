@@ -61,14 +61,14 @@ Making this project taught me:
 
 This project has everything needed:
 
-**2 HTML Pages:** ✅
+**2 HTML Pages:**
 - index.html (planting page)
 - garden.html (care page)
 
-**5+ HTML/CSS Features per page:** ✅
+**5+ HTML/CSS Features per page:**
 - Forms, buttons, grids, animations, hover effects, gradients, etc.
 
-**3 JavaScript Functions per page:** ✅
+**3 JavaScript Functions per page:**
 
 **Page 1 (index.html):**
 1. `plantFlower()` - handles clicking to plant (event listeners + DOM manipulation)
@@ -80,7 +80,7 @@ This project has everything needed:
 2. `changeWeather()` - weather control with health effects (conditionals + styling via JS)
 3. `checkPlant()` - plant health checker form (event listeners + DOM manipulation)
 
-**User Interactions:** ✅
+**User Interactions:**
 - Click to plant, button clicks, form submissions, live updates
 
 ## Credits
